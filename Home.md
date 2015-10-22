@@ -1,1 +1,1 @@
-Welcome to the test-java wiki!
+Use the links in the sidebar to navigate.
