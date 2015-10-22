@@ -25,7 +25,7 @@ Download and install the latest version of GitHub Desktop. This will automatical
 
 **4. Setup HipChat**
 
-Link: <https://www.hipchat.com/invite/462811/57e59e1eb6cce69a3f40e73be56f4c70?utm_campaign=company_room_link>
+Link: I will send you the link...
 
 I'd like to give HipChat a try for team discussions and collaboration.  This will allow us to communicate in groups on tasks whether we are in the office or not.  Again, you'll have to sign up for an account (preferably with your Schneider email).  HipChat can be accessed from iOS, Android, Mac/Windows Desktop, or a browser -- without VPN, so it might be good for work-at-home days.  It also stores conversations, which immediately makes it better than vanilla SameTime.
 
